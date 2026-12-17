@@ -1,0 +1,269 @@
+// Content for the City Palace, Udaipur 3D viewer.
+// Edit this file to correct or extend the text; no 3D code needs to change.
+// NOTE: the 3D model is a stylised reconstruction, not a survey-accurate scan.
+// Historical text summarises commonly published accounts; please verify before citing.
+
+export const PLACES = [
+  // ───────────── EXTERIOR ─────────────
+  {
+    id: 'hathi-pol', scene: 'exterior', name: 'Hathi Pol', local: 'हाथी पोल · Elephant Gate',
+    era: 'Main ceremonial entrance',
+    pos: [-72, 15, 6], cam: [-58, 18, 40], look: [-72, 8, 4],
+    summary: 'The "Elephant Gate", the principal entrance to the palace complex from the town side.',
+    history: [
+      'Pols (gates) were the defended thresholds of Rajput forts and palaces. Hathi Pol takes its name from the elephants that once passed through it in processions, which is why the opening is so tall.',
+      'Visitors today still begin their route here, moving inward through a sequence of gates and courtyards that was designed to impress, and to control, who could approach the Maharana.'
+    ],
+    tags: ['Gate', 'Entrance']
+  },
+  {
+    id: 'bari-pol', scene: 'exterior', name: 'Bari Pol', local: 'बड़ी पोल · Great Gate',
+    era: 'Inner gateway',
+    pos: [-52, 13, 8], cam: [-40, 16, 38], look: [-52, 7, 4],
+    summary: 'The "Big Gate" leading from the outer approach toward the palace courtyards.',
+    history: [
+      'Bari Pol is the second great gateway on the traditional route in. Passing through it brings a visitor out of the public town and into the more private world of the palace precinct.',
+      'Beyond it the path leads on toward the Tripolia gate and the Rajya Angan (royal courtyard).'
+    ],
+    tags: ['Gate']
+  },
+  {
+    id: 'tripolia', scene: 'exterior', name: 'Tripolia Gate', local: 'त्रिपोलिया · Triple Gate',
+    era: 'Ceremonial gate',
+    pos: [-32, 14, 9], cam: [-22, 17, 38], look: [-32, 7, 4],
+    summary: 'A three-arched gate used for the tulabhar, the ritual of weighing the Maharana against gold and silver.',
+    history: [
+      'Tripolia ("three gates") has three arched openings. It is traditionally linked with the tulabhar ceremony, in which a ruler was weighed against gold or silver which was then distributed as charity.',
+      'Its position makes it the formal front door of the inner palace, leading toward the courtyards of the Mardana Mahal.'
+    ],
+    tags: ['Gate', 'Ritual']
+  },
+  {
+    id: 'mardana', scene: 'exterior', name: 'Mardana Mahal', local: 'मर्दाना महल · The Royal Apartments',
+    era: 'Founded 1550s, extended for centuries',
+    pos: [-8, 33, 8], cam: [0, 30, 95], look: [-8, 14, 0],
+    summary: 'The oldest and grandest part of the palace: the Maharana\'s public and private rooms, today the City Palace Museum.',
+    history: [
+      'Udaipur was founded around 1553 by Maharana Udai Singh II. Tradition says he met a hermit on the hill beside Lake Pichola, who told him to build there, a spot sheltered by the Aravalli hills and the lake.',
+      'After Chittorgarh fell to Akbar in 1568, Udaipur became the capital of Mewar. Over roughly four centuries successive Maharanas added wings, courtyards and pavilions. Though built in stages, the long facade reads as one composition.',
+      'The facade is commonly cited as about 244 m long and 30 m high, built of granite and marble in a blend of Rajasthani, Mughal and European influences.'
+    ],
+    tags: ['Palace', 'Museum']
+  },
+  {
+    id: 'zenana', scene: 'exterior', name: 'Zenana Mahal', local: 'ज़नाना महल · Queens\' Apartments',
+    era: 'Women\'s quarters',
+    pos: [22, 33, 8], cam: [34, 30, 95], look: [22, 14, 0],
+    summary: 'The private apartments of the royal women, set around courtyards screened from the public side.',
+    history: [
+      'In Rajput palaces the zenana was the self-contained domestic world of the queens and their attendants, with its own courtyards, terraces and carved stone jali screens that allowed women to watch ceremonies unseen.',
+      'The rooms are now part of the museum and house collections of painting, textiles and household objects.'
+    ],
+    tags: ['Palace', 'Museum']
+  },
+  {
+    id: 'kanch-burj', scene: 'exterior', name: 'Kanch Burj', local: 'काँच बुर्ज · Glass Tower',
+    era: 'Viewing tower',
+    pos: [42, 47, 2], cam: [60, 42, 80], look: [42, 28, 0],
+    summary: 'A tall lookout tower in the upper palace with views over Lake Pichola and the old city.',
+    history: [
+      'Burjs (towers) in Rajput architecture served as lookouts and as places to take in the view. This one crowns the upper levels of the palace, rising above the facade.',
+      'From such terraces the Maharanas could survey the lake, its island palaces and the city below.'
+    ],
+    tags: ['Tower', 'Viewpoint']
+  },
+  {
+    id: 'amar-vilas', scene: 'exterior', name: 'Amar Vilas', local: 'अमर विलास · Hanging Garden',
+    era: 'Upper terrace garden',
+    pos: [0, 44, -4], cam: [8, 52, 55], look: [0, 33, -4],
+    summary: 'A raised garden on the palace\'s upper level, planted with trees and surrounded by pavilions.',
+    history: [
+      'Amar Vilas is a courtyard garden built at the height of the palace, so that trees and fountains sit high above the lake. It is often described as a hanging garden.',
+      'It shows how the palace was built into the hillside, with rooms and gardens stepped on several levels.'
+    ],
+    tags: ['Garden']
+  },
+  {
+    id: 'shambhu-niwas', scene: 'exterior', name: 'Shambhu Niwas', local: 'शम्भू निवास',
+    era: '19th century',
+    pos: [70, 24, 8], cam: [80, 24, 70], look: [70, 10, 0],
+    summary: 'A later wing at the southern end of the main facade, named for Maharana Shambhu Singh (r. 1861–1874).',
+    history: [
+      'Shambhu Niwas is one of the later additions that extended the palace southward along the lake.',
+      'It is associated with the 19th-century phase of building, when European taste began to appear beside traditional Rajput forms.'
+    ],
+    tags: ['Palace']
+  },
+  {
+    id: 'shiv-niwas', scene: 'exterior', name: 'Shiv Niwas Palace', local: 'शिव निवास पैलेस',
+    era: 'Late 19th – early 20th century',
+    pos: [93, 24, 8], cam: [100, 26, 75], look: [93, 10, 0],
+    summary: 'A royal guest palace that now operates as a heritage hotel, with a courtyard pool and lake views.',
+    history: [
+      'Shiv Niwas was built as the residence and guest palace of the Mewar rulers, hosting visiting dignitaries.',
+      'In the 20th century the family converted it into a heritage hotel, an early example of an Indian royal palace being opened to the public to fund its own upkeep.'
+    ],
+    tags: ['Palace', 'Hotel']
+  },
+  {
+    id: 'fateh-prakash', scene: 'exterior', name: 'Fateh Prakash Palace', local: 'फतेह प्रकाश महल',
+    era: 'Maharana Fateh Singh (r. 1884–1930)',
+    pos: [122, 28, 8], cam: [125, 30, 80], look: [122, 12, 0],
+    summary: 'A grand palace built under Maharana Fateh Singh, home to the Durbar Hall and the Crystal Gallery.',
+    history: [
+      'Named for Maharana Fateh Singh, it was built in the late 19th and early 20th century and has European-influenced public rooms.',
+      'It contains the grand Durbar Hall, with chandeliers, and a gallery associated with the famous crystal collection ordered by Maharana Sajjan Singh.'
+    ],
+    tags: ['Palace', 'Durbar']
+  },
+  {
+    id: 'jag-niwas', scene: 'exterior', name: 'Jag Niwas (Lake Palace)', local: 'जग निवास',
+    era: 'Built 1740s, Maharana Jagat Singh II',
+    pos: [-35, 14, 105], cam: [-5, 22, 150], look: [-35, 5, 105],
+    summary: 'The white marble island summer palace on Lake Pichola, begun in the 1740s.',
+    history: [
+      'Jag Niwas was commissioned by Maharana Jagat Singh II in the mid-18th century as a summer retreat, rising straight from the lake.',
+      'Its courtyards, gardens and pavilions made it a cool escape from the heat, and it is now one of the best-known hotel palaces in India.'
+    ],
+    tags: ['Island', 'Lake']
+  },
+  {
+    id: 'jag-mandir', scene: 'exterior', name: 'Jag Mandir', local: 'जग मंदिर · Lake Garden Palace',
+    era: 'Begun 17th century',
+    pos: [95, 14, 135], cam: [75, 24, 185], look: [95, 5, 135],
+    summary: 'A second island palace, known for its garden courtyard and as a refuge for royal guests.',
+    history: [
+      'Jag Mandir was begun in the early 17th century and was extended by later rulers. It has been used for pleasure gatherings and receptions.',
+      'Tradition holds that it sheltered a Mughal prince during a period of exile, a story often told about the palace.'
+    ],
+    tags: ['Island', 'Lake']
+  },
+  {
+    id: 'pichola', scene: 'exterior', name: 'Lake Pichola', local: 'पिछोला झील',
+    era: 'Medieval artificial lake',
+    pos: [30, 3, 70], cam: [30, 40, 210], look: [30, 5, 60],
+    summary: 'The man-made lake that frames the palace and gives Udaipur its "City of Lakes" reputation.',
+    history: [
+      'Pichola was enlarged by the Mewar rulers and became the centre of the city\'s water supply and its royal setting.',
+      'Every palace on its shore, and both of the island palaces, was arranged to be seen across the water.'
+    ],
+    tags: ['Lake']
+  },
+
+  // ───────────── INTERIOR ─────────────
+  {
+    id: 'mor-chowk', scene: 'interior', room: 'mor', name: 'Mor Chowk', local: 'मोर चौक · Peacock Courtyard',
+    era: 'Peacock mosaics, 19th century',
+    summary: 'A courtyard decorated with peacock mosaics made from small pieces of coloured glass.',
+    history: [
+      'The peacock, associated with the monsoon and with beauty, is the signature motif of this courtyard. The panels are inlaid with thousands of pieces of coloured glass.',
+      'Mor Chowk is one of the most photographed spaces in the palace and sits at the heart of the museum route.'
+    ],
+    tags: ['Courtyard', 'Mosaic']
+  },
+  {
+    id: 'manak-mahal', scene: 'interior', room: 'manak', name: 'Manak Mahal', local: 'माणक महल · Ruby Palace',
+    era: '17th century onward',
+    summary: 'A chamber richly decorated with glass and mirror work.',
+    history: [
+      'Manak Mahal, the "Ruby Palace", is decorated with glass and mirror work that catches light from lamps and from the windows.',
+      'Rooms like this were used for receptions and for seasonal and ceremonial events.'
+    ],
+    tags: ['Mirror work']
+  },
+  {
+    id: 'krishna-vilas', scene: 'interior', room: 'krishna', name: 'Krishna Vilas', local: 'कृष्ण विलास',
+    era: 'Painting gallery',
+    summary: 'A gallery of Mewar miniature paintings, associated with Princess Krishna Kumari.',
+    history: [
+      'Mewar was a major centre of miniature painting, with detailed scenes of court life, processions, hunts and Hindu epics painted on paper and cloth.',
+      'The hall is associated with Princess Krishna Kumari, whose early-19th-century story is among the best-known tragedies of Rajput history.'
+    ],
+    tags: ['Painting']
+  },
+  {
+    id: 'chini-chitrashala', scene: 'interior', room: 'chini', name: 'Chini Chitrashala', local: 'चीनी चित्रशाला · China Gallery',
+    era: 'Tiled hall',
+    summary: 'A room whose walls are covered in blue-and-white tiles in Dutch and Chinese styles.',
+    history: [
+      'Tin-glazed blue-and-white tiles were prestige imports across the early modern world. In Udaipur they were used to clad whole walls.',
+      'The hall shows the cosmopolitan taste of the court and its trade connections.'
+    ],
+    tags: ['Tiles']
+  },
+  {
+    id: 'moti-mahal', scene: 'interior', room: 'moti', name: 'Moti Mahal', local: 'मोती महल · Pearl Palace',
+    era: 'Royal chamber',
+    summary: 'The "Pearl Palace", a pale chamber with mirror and inlay work.',
+    history: [
+      'Moti Mahal is an intimate chamber named for the lustre of its decoration, a reminder that palace rooms were meant to glow in lamplight.',
+      'Like neighbouring rooms, it is now part of the museum.'
+    ],
+    tags: ['Chamber']
+  },
+  {
+    id: 'surya-chopar', scene: 'interior', room: 'surya', name: 'Surya Chopar', local: 'सूर्य चौपड़ · Sun Court',
+    era: 'Dynastic emblem',
+    summary: 'A court dominated by a large sun emblem, the symbol of the Mewar dynasty.',
+    history: [
+      'The Sisodia rulers of Mewar claim descent from the solar dynasty (Suryavansh). The blazing sun is therefore their emblem and appears on royal flags and architecture.',
+      'The sun here stands for lineage and legitimacy as much as for decoration.'
+    ],
+    tags: ['Emblem']
+  },
+  {
+    id: 'zenana-chowk', scene: 'interior', room: 'zenana', name: 'Laxmi Chowk (Zenana)', local: 'लक्ष्मी चौक',
+    era: 'Courtyard of the women\'s apartments',
+    summary: 'A courtyard of the queens\' quarters with a garden tree and carved jali screens.',
+    history: [
+      'Stone lattice windows (jalis) let breezes and light into the zenana while shielding the women from outside view.',
+      'The courtyard served as a social and ceremonial space for the palace\'s women.'
+    ],
+    tags: ['Courtyard', 'Jali']
+  },
+  {
+    id: 'durbar', scene: 'interior', room: 'durbar', name: 'Durbar Hall', local: 'दरबार हॉल',
+    era: 'Fateh Prakash Palace, c. 1900',
+    summary: 'A grand ceremonial hall hung with chandeliers, for formal court receptions.',
+    history: [
+      'The Durbar Hall is a large assembly room for state occasions, with a throne, red carpets and many chandeliers: a European-influenced counterpart to the older Rajput courts.',
+      'It reflects the tastes of the Mewar court around the time of Maharana Fateh Singh.'
+    ],
+    tags: ['Hall', 'Throne']
+  },
+  {
+    id: 'crystal', scene: 'interior', room: 'crystal', name: 'Crystal Gallery', local: 'क्रिस्टल गैलरी',
+    era: 'Ordered by Sajjan Singh, 1870s',
+    summary: 'A gallery of glass furniture and objects ordered from England for Maharana Sajjan Singh.',
+    history: [
+      'Maharana Sajjan Singh (r. 1874–1884) ordered an extraordinary collection of crystal furniture from a Birmingham firm. Chairs, tables, even a bed, all in glass.',
+      'He died before the order arrived and the pieces were reportedly left packed away for years before being displayed.'
+    ],
+    tags: ['Glass', 'Collection']
+  }
+];
+
+export const TIMELINE = [
+  { year: 'c. 1553', title: 'Udaipur founded', text: 'Maharana Udai Singh II chooses the shore of Lake Pichola for a new capital and begins the palace.' },
+  { year: '1568', title: 'Fall of Chittorgarh', text: 'Akbar captures the old fort of Chittorgarh; Udaipur becomes the main seat of Mewar.' },
+  { year: '1572–1597', title: 'Maharana Pratap', text: 'Udai Singh\'s son Pratap resists Mughal rule, and becomes a folk hero of Rajput history.' },
+  { year: '17th century', title: 'Peace and building', text: 'After a treaty with the Mughals, Mewar enjoys calm; pavilions, temples and Jag Mandir rise.' },
+  { year: '1740s', title: 'Jag Niwas', text: 'Maharana Jagat Singh II builds the island Lake Palace on Pichola.' },
+  { year: '1874–1884', title: 'Sajjan Singh', text: 'Orders the crystal collection and modernises the city.' },
+  { year: '1884–1930', title: 'Fateh Singh', text: 'The Fateh Prakash wing and Durbar Hall are completed in a grand, European-influenced style.' },
+  { year: '1948–49', title: 'Mewar joins India', text: 'The former kingdom merges into the Union of Rajasthan, and then into the Indian republic.' },
+  { year: '20th century', title: 'Palace opens to the public', text: 'Parts become a museum and heritage hotels so the upkeep can be funded.' }
+];
+
+export const GLOSSARY = [
+  ['Pol', 'A fortified gate.'],
+  ['Mahal', 'Palace or a palatial building.'],
+  ['Chowk', 'A courtyard.'],
+  ['Mardana', 'The men\'s or public part of a palace.'],
+  ['Zenana', 'The women\'s quarters.'],
+  ['Jali', 'A carved stone lattice screen.'],
+  ['Burj', 'A tower or bastion.'],
+  ['Chhatri', 'A domed pavilion, usually on a roof.'],
+  ['Jharokha', 'An overhanging balcony window.'],
+  ['Durbar', 'A royal court or formal audience.']
+];

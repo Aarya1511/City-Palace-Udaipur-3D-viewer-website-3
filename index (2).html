@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City Palace, Udaipur — 3D Interior &amp; Exterior Viewer</title>
+<meta name="description" content="Explore the City Palace of Udaipur in 3D: the lakeside facade, gates, island palaces and interior halls, with the name and history of each place.">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body data-mode="exterior">
+<header class="top">
+  <div class="brand"><span class="logo">☀</span><div><h1>City Palace, Udaipur</h1><p>An interactive 3D guide · Mewar, Rajasthan</p></div></div>
+  <nav><a href="#viewer-section">3D Viewer</a><a href="#history">History</a><a href="#glossary-section">Glossary</a><a href="#about">About</a></nav>
+</header>
+
+<section id="viewer-section">
+  <div id="viewer">
+    <div id="pins"></div>
+    <div id="loading">Loading 3D palace…</div>
+
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="View mode">
+        <button data-mode="exterior" class="on">Exterior</button>
+        <button data-mode="interior">Interior</button>
+      </div>
+      <button id="home">⌂ Reset view</button>
+      <button id="tour">▶ Guided tour</button>
+      <label class="chk"><input type="checkbox" id="labels" checked> Labels</label>
+      <button id="toggle-list" >☰ Places</button>
+    </div>
+
+    <aside id="side" class="collapsed"><h3>Places</h3><div id="list"></div></aside>
+    <article id="card"></article>
+    <p class="hint">Drag to rotate · scroll / pinch to zoom · right-drag to pan · <b>W A S D</b> to move · click a label for its history</p>
+    <noscript><p class="nojs">This viewer needs JavaScript and WebGL.</p></noscript>
+  </div>
+</section>
+
+<section id="history" class="wrap">
+  <h2>A short history</h2>
+  <p class="intro">The City Palace stands on the east bank of Lake Pichola. It was begun by Maharana Udai Singh II around 1553 and grew over roughly four centuries into a cluster of palaces, courtyards and gates.</p>
+  <ol id="timeline" class="timeline"></ol>
+</section>
+
+<section id="glossary-section" class="wrap">
+  <h2>Words you will meet</h2>
+  <dl id="glossary" class="glossary"></dl>
+</section>
+
+<section id="about" class="wrap">
+  <h2>About this project</h2>
+  <p>This is an open-source educational visualisation. The 3D scene is built in code (Three.js) and is a <b>stylised model, not a survey-accurate reconstruction</b>: proportions, room layout and decoration are simplified, and the interior rooms are arranged in a grid for exploration rather than in their real positions.</p>
+  <p>Historical text summarises commonly published accounts and may simplify or omit details; please check dates and attributions against museum and scholarly sources before citing. Corrections are welcome as pull requests: all text lives in <code>js/data.js</code>.</p>
+</section>
+<footer>Made with Three.js · MIT licence</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
