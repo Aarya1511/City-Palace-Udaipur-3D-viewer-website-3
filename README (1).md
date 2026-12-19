@@ -1,6 +1,6 @@
 # City Palace, Udaipur — 3D Viewer
 
-An interactive, browser-based 3D guide to the **City Palace of Udaipur** (Mewar, Rajasthan): the lakeside facade, gates, island palaces and nine interior halls, each labelled with its name and history.
+This is an interactive website to explore the interior and exterior of the city palace Udaipur. It can be used to view the designs and is can be useful for people interested in the history of Mewar. 
 
 **No build step, no dependencies to install.** It is plain HTML + CSS + ES modules, using [Three.js](https://threejs.org) from a CDN.
 
